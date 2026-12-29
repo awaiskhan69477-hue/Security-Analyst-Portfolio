@@ -1,4 +1,6 @@
-# Awais Khan | Cybersecurity Portfolio
+<img width="1672" height="700" alt="image" src="https://github.com/user-attachments/assets/72acba8c-571a-4d55-8bad-50d5b899e1f2" />
+
+# Awais Khan | SOC-Analyst-Portfolio
 
 A personal cybersecurity portfolio showcasing my journey towards becoming a SOC Analyst L1. This website highlights my technical skills, cybersecurity projects, internship experience, practical security labs and continuous learning.
 
