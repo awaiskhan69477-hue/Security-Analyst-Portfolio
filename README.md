@@ -1,6 +1,5 @@
 <img width="1672" height="700" alt="image" src="https://github.com/user-attachments/assets/72acba8c-571a-4d55-8bad-50d5b899e1f2" />
-
-# Awais Khan | SOC-Analyst-Portfolio
+# Awais Khan | Security Analyst Portfolio
 
 A personal cybersecurity portfolio showcasing my journey towards becoming a SOC Analyst L1. This website highlights my technical skills, cybersecurity projects, internship experience, practical security labs and continuous learning.
 
@@ -20,9 +19,9 @@ This portfolio serves as a central place to present my technical background, pra
 
 ## Portfolio Website
 
-**Live Website:** [Visit My Portfolio](YOUR_VERCEL_URL)
+**Live Website:** Visit My Portfolio
 
-**GitHub Repository:** [Cybersecurity Portfolio](https://github.com/awaiskhan69477-hue/cybersecurity-portfolio)
+**GitHub Repository:** [Security Analyst Portfolio](https://github.com/awaiskhan69477-hue/Security-Analyst-Portfolio)
 
 ---
 
@@ -31,17 +30,20 @@ This portfolio serves as a central place to present my technical background, pra
 The portfolio is organised into the following sections:
 
 ### 1. Home
+
 - Introduction and professional identity.
 - SOC Analyst portfolio presentation.
 - Downloadable resume.
 - Navigation to featured projects and other sections.
 
 ### 2. About
+
 - Personal and professional introduction.
 - Cybersecurity learning journey.
 - Overview of practical knowledge and experience.
 
 ### 3. Focus Areas
+
 Highlights the main cybersecurity areas I am developing:
 
 - SIEM and Security Operations
@@ -117,7 +119,7 @@ The portfolio is developed using standard frontend technologies.
 ## Project Structure
 
 ```text
-cybersecurity-portfolio/
+Security-Analyst-Portfolio/
 │
 ├── index.html
 │   └── Main portfolio homepage
@@ -185,13 +187,13 @@ This is a static frontend project. It does not require a backend, database or bu
 **1. Clone the repository**
 
 ```bash
-git clone https://github.com/awaiskhan69477-hue/cybersecurity-portfolio.git
+git clone https://github.com/awaiskhan69477-hue/Security-Analyst-Portfolio.git
 ```
 
 **2. Open the project directory**
 
 ```bash
-cd cybersecurity-portfolio
+cd Security-Analyst-Portfolio
 ```
 
 **3. Open the project**
@@ -268,7 +270,7 @@ My current learning and practical activities include:
 
 For professional opportunities, collaboration or cybersecurity discussions:
 
-**Email:** awaiskhan69477@gmail.com
+**Email:** [awaiskhan69477@gmail.com](mailto:awaiskhan69477@gmail.com)
 
 **LinkedIn:** [Awais Khan](https://www.linkedin.com/in/awais-khan-16a756424/)
 
@@ -281,6 +283,12 @@ This portfolio represents my practical learning, technical development and profe
 I believe cybersecurity requires continuous learning, practical experience, curiosity and the ability to investigate problems using evidence.
 
 My goal is to continue developing my skills in Security Operations and Threat Detection and contribute to a cybersecurity team as a SOC Analyst L1.
+
+---
+
+**Developed by Awais Khan**
+
+*Cybersecurity | Security Operations | Threat Detection*
 
 ---
 
