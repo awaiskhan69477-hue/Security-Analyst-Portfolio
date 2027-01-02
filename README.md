@@ -22,7 +22,7 @@ This portfolio serves as a central place to present my technical background, pra
 
 **Live Website:** Visit My Portfolio
 
-**GitHub Repository:** [Security Analyst Portfolio](https://github.com/awaiskhan69477-hue/Security-Analyst-Portfolio)
+**GitHub Repository:** [Security Analyst Portfolio](https://socanalyst-portfolio.vercel.app/)
 
 ---
 
